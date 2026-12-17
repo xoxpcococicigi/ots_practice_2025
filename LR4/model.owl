@@ -1,0 +1,268 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:owl="http://www.w3.org/2002/07/owl#" xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#" xmlns="https://github.com/xoxpcococicigi/ots_practice_2025/LR4#" xml:base="https://github.com/xoxpcococicigi/ots_practice_2025/LR4">
+<owl:Ontology rdf:about=""/>
+<owl:Class rdf:about="#Action"/>
+<owl:Class rdf:about="#Event"/>
+<owl:Class rdf:about="#Interface"/>
+<owl:Class rdf:about="#Reason"/>
+<owl:Class rdf:about="#Step"/>
+<owl:Class rdf:about="#User"/>
+<owl:ObjectProperty rdf:about="#HAS_STATE"/>
+<owl:ObjectProperty rdf:about="#INVOLVES_INTERACTION_WITH"/>
+<owl:ObjectProperty rdf:about="#IS_PART_OF"/>
+<owl:ObjectProperty rdf:about="#IS_REASON_FOR"/>
+<owl:ObjectProperty rdf:about="#IS_TARGET_ACTION_FOR"/>
+<owl:ObjectProperty rdf:about="#MATERIALIZES_IN"/>
+<owl:ObjectProperty rdf:about="#PRECEDES"/>
+<owl:ObjectProperty rdf:about="#TRIGGERS"/>
+<owl:DatatypeProperty rdf:about="#codename"/>
+<owl:DatatypeProperty rdf:about="#name"/>
+<owl:DatatypeProperty rdf:about="#type"/>
+<owl:DatatypeProperty rdf:about="#uiType"/>
+<owl:NamedIndividual rdf:about="#u1"><rdf:type rdf:resource="#User"/>
+<name rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Постоянный покупатель</name>
+<HAS_STATE rdf:resource="#r1"/>
+</owl:NamedIndividual>
+<owl:NamedIndividual rdf:about="#r1"><rdf:type rdf:resource="#Reason"/>
+<name rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Нет времени идти в магазин</name>
+<IS_REASON_FOR rdf:resource="#s1"/>
+</owl:NamedIndividual>
+<owl:NamedIndividual rdf:about="#u2"><rdf:type rdf:resource="#User"/>
+<name rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Новый пользователь</name>
+<HAS_STATE rdf:resource="#r2"/>
+</owl:NamedIndividual>
+<owl:NamedIndividual rdf:about="#r2"><rdf:type rdf:resource="#Reason"/>
+<name rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Дома закончились продукты</name>
+<IS_REASON_FOR rdf:resource="#s1"/>
+</owl:NamedIndividual>
+<owl:NamedIndividual rdf:about="#s1"><rdf:type rdf:resource="#Step"/>
+<name rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Открыть каталог</name>
+<PRECEDES rdf:resource="#s2"/>
+<MATERIALIZES_IN rdf:resource="#a1"/>
+</owl:NamedIndividual>
+<owl:NamedIndividual rdf:about="#s2"><rdf:type rdf:resource="#Step"/>
+<name rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Найти товар</name>
+<PRECEDES rdf:resource="#s3"/>
+<MATERIALIZES_IN rdf:resource="#a2"/>
+<MATERIALIZES_IN rdf:resource="#a3"/>
+<MATERIALIZES_IN rdf:resource="#a4"/>
+<MATERIALIZES_IN rdf:resource="#a5"/>
+</owl:NamedIndividual>
+<owl:NamedIndividual rdf:about="#s3"><rdf:type rdf:resource="#Step"/>
+<name rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Добавить товар в корзину</name>
+<PRECEDES rdf:resource="#s4"/>
+<MATERIALIZES_IN rdf:resource="#a6"/>
+</owl:NamedIndividual>
+<owl:NamedIndividual rdf:about="#s4"><rdf:type rdf:resource="#Step"/>
+<name rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Перейти в корзину</name>
+<PRECEDES rdf:resource="#s5"/>
+<MATERIALIZES_IN rdf:resource="#a7"/>
+<MATERIALIZES_IN rdf:resource="#a8"/>
+<MATERIALIZES_IN rdf:resource="#a9"/>
+</owl:NamedIndividual>
+<owl:NamedIndividual rdf:about="#s5"><rdf:type rdf:resource="#Step"/>
+<name rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Выбрать доставку и адрес</name>
+<PRECEDES rdf:resource="#s6"/>
+<MATERIALIZES_IN rdf:resource="#a10"/>
+<MATERIALIZES_IN rdf:resource="#a11"/>
+</owl:NamedIndividual>
+<owl:NamedIndividual rdf:about="#s6"><rdf:type rdf:resource="#Step"/>
+<name rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Выбрать способ оплаты</name>
+<PRECEDES rdf:resource="#s7"/>
+<MATERIALIZES_IN rdf:resource="#a12"/>
+<MATERIALIZES_IN rdf:resource="#a13"/>
+</owl:NamedIndividual>
+<owl:NamedIndividual rdf:about="#s7"><rdf:type rdf:resource="#Step"/>
+<name rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Подтвердить заказ</name>
+<IS_TARGET_ACTION_FOR rdf:resource="#r1"/>
+<IS_TARGET_ACTION_FOR rdf:resource="#r2"/>
+<MATERIALIZES_IN rdf:resource="#a14"/>
+</owl:NamedIndividual>
+<owl:NamedIndividual rdf:about="#i1"><rdf:type rdf:resource="#Interface"/>
+<name rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Экран каталога</name>
+<codename rdf:datatype="http://www.w3.org/2001/XMLSchema#string">catalogScreen</codename>
+<uiType rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Screen</uiType>
+</owl:NamedIndividual>
+<owl:NamedIndividual rdf:about="#i2"><rdf:type rdf:resource="#Interface"/>
+<name rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Строка поиска</name>
+<codename rdf:datatype="http://www.w3.org/2001/XMLSchema#string">searchField</codename>
+<uiType rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Field</uiType>
+<IS_PART_OF rdf:resource="#i1"/>
+</owl:NamedIndividual>
+<owl:NamedIndividual rdf:about="#i3"><rdf:type rdf:resource="#Interface"/>
+<name rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Экран поисковой выдачи</name>
+<codename rdf:datatype="http://www.w3.org/2001/XMLSchema#string">searchScreen</codename>
+<uiType rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Screen</uiType>
+</owl:NamedIndividual>
+<owl:NamedIndividual rdf:about="#i4"><rdf:type rdf:resource="#Interface"/>
+<name rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Кнопка «Добавить в корзину»</name>
+<codename rdf:datatype="http://www.w3.org/2001/XMLSchema#string">addToCartButton</codename>
+<uiType rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Button</uiType>
+<IS_PART_OF rdf:resource="#i3"/>
+</owl:NamedIndividual>
+<owl:NamedIndividual rdf:about="#i5"><rdf:type rdf:resource="#Interface"/>
+<name rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Экран корзины</name>
+<codename rdf:datatype="http://www.w3.org/2001/XMLSchema#string">cartScreen</codename>
+<uiType rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Screen</uiType>
+</owl:NamedIndividual>
+<owl:NamedIndividual rdf:about="#i6"><rdf:type rdf:resource="#Interface"/>
+<name rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Кнопка «Оформить заказ»</name>
+<codename rdf:datatype="http://www.w3.org/2001/XMLSchema#string">checkoutButton</codename>
+<uiType rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Button</uiType>
+<IS_PART_OF rdf:resource="#i5"/>
+</owl:NamedIndividual>
+<owl:NamedIndividual rdf:about="#i7"><rdf:type rdf:resource="#Interface"/>
+<name rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Экран выбора доставки</name>
+<codename rdf:datatype="http://www.w3.org/2001/XMLSchema#string">deliveryScreen</codename>
+<uiType rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Screen</uiType>
+</owl:NamedIndividual>
+<owl:NamedIndividual rdf:about="#i8"><rdf:type rdf:resource="#Interface"/>
+<name rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Экран оплаты</name>
+<codename rdf:datatype="http://www.w3.org/2001/XMLSchema#string">paymentScreen</codename>
+<uiType rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Screen</uiType>
+</owl:NamedIndividual>
+<owl:NamedIndividual rdf:about="#i9"><rdf:type rdf:resource="#Interface"/>
+<name rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Кнопка «Подтвердить заказ»</name>
+<codename rdf:datatype="http://www.w3.org/2001/XMLSchema#string">confirmOrderButton</codename>
+<uiType rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Button</uiType>
+</owl:NamedIndividual>
+<owl:NamedIndividual rdf:about="#a1"><rdf:type rdf:resource="#Action"/>
+<name rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Просмотр каталога</name>
+<type rdf:datatype="http://www.w3.org/2001/XMLSchema#string">View</type>
+<INVOLVES_INTERACTION_WITH rdf:resource="#i1"/>
+<PRECEDES rdf:resource="#a2"/>
+<TRIGGERS rdf:resource="#e1"/>
+</owl:NamedIndividual>
+<owl:NamedIndividual rdf:about="#a2"><rdf:type rdf:resource="#Action"/>
+<name rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Выбор строки поиска</name>
+<type rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Click</type>
+<INVOLVES_INTERACTION_WITH rdf:resource="#i2"/>
+<PRECEDES rdf:resource="#a3"/>
+<TRIGGERS rdf:resource="#e2"/>
+</owl:NamedIndividual>
+<owl:NamedIndividual rdf:about="#a3"><rdf:type rdf:resource="#Action"/>
+<name rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Ввод названия товара</name>
+<type rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Type</type>
+<INVOLVES_INTERACTION_WITH rdf:resource="#i2"/>
+<PRECEDES rdf:resource="#a4"/>
+<TRIGGERS rdf:resource="#e3"/>
+</owl:NamedIndividual>
+<owl:NamedIndividual rdf:about="#a4"><rdf:type rdf:resource="#Action"/>
+<name rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Просмотр выдачи</name>
+<type rdf:datatype="http://www.w3.org/2001/XMLSchema#string">View</type>
+<INVOLVES_INTERACTION_WITH rdf:resource="#i3"/>
+<PRECEDES rdf:resource="#a5"/>
+<TRIGGERS rdf:resource="#e4"/>
+</owl:NamedIndividual>
+<owl:NamedIndividual rdf:about="#a5"><rdf:type rdf:resource="#Action"/>
+<name rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Прокрутка выдачи</name>
+<type rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Scroll</type>
+<INVOLVES_INTERACTION_WITH rdf:resource="#i3"/>
+<PRECEDES rdf:resource="#a6"/>
+<TRIGGERS rdf:resource="#e5"/>
+</owl:NamedIndividual>
+<owl:NamedIndividual rdf:about="#a6"><rdf:type rdf:resource="#Action"/>
+<name rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Добавление в корзину</name>
+<type rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Click</type>
+<INVOLVES_INTERACTION_WITH rdf:resource="#i4"/>
+<PRECEDES rdf:resource="#a7"/>
+<TRIGGERS rdf:resource="#e6"/>
+</owl:NamedIndividual>
+<owl:NamedIndividual rdf:about="#a7"><rdf:type rdf:resource="#Action"/>
+<name rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Просмотр корзины</name>
+<type rdf:datatype="http://www.w3.org/2001/XMLSchema#string">View</type>
+<INVOLVES_INTERACTION_WITH rdf:resource="#i5"/>
+<PRECEDES rdf:resource="#a8"/>
+<TRIGGERS rdf:resource="#e7"/>
+</owl:NamedIndividual>
+<owl:NamedIndividual rdf:about="#a8"><rdf:type rdf:resource="#Action"/>
+<name rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Прокрутка корзины</name>
+<type rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Scroll</type>
+<INVOLVES_INTERACTION_WITH rdf:resource="#i5"/>
+<PRECEDES rdf:resource="#a9"/>
+<TRIGGERS rdf:resource="#e8"/>
+</owl:NamedIndividual>
+<owl:NamedIndividual rdf:about="#a9"><rdf:type rdf:resource="#Action"/>
+<name rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Открытие оформления</name>
+<type rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Click</type>
+<INVOLVES_INTERACTION_WITH rdf:resource="#i6"/>
+<PRECEDES rdf:resource="#a10"/>
+<TRIGGERS rdf:resource="#e9"/>
+</owl:NamedIndividual>
+<owl:NamedIndividual rdf:about="#a10"><rdf:type rdf:resource="#Action"/>
+<name rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Просмотр доставки</name>
+<type rdf:datatype="http://www.w3.org/2001/XMLSchema#string">View</type>
+<INVOLVES_INTERACTION_WITH rdf:resource="#i7"/>
+<PRECEDES rdf:resource="#a11"/>
+<TRIGGERS rdf:resource="#e10"/>
+</owl:NamedIndividual>
+<owl:NamedIndividual rdf:about="#a11"><rdf:type rdf:resource="#Action"/>
+<name rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Выбор адреса</name>
+<type rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Click</type>
+<INVOLVES_INTERACTION_WITH rdf:resource="#i7"/>
+<PRECEDES rdf:resource="#a12"/>
+<TRIGGERS rdf:resource="#e11"/>
+</owl:NamedIndividual>
+<owl:NamedIndividual rdf:about="#a12"><rdf:type rdf:resource="#Action"/>
+<name rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Просмотр оплаты</name>
+<type rdf:datatype="http://www.w3.org/2001/XMLSchema#string">View</type>
+<INVOLVES_INTERACTION_WITH rdf:resource="#i8"/>
+<PRECEDES rdf:resource="#a13"/>
+<TRIGGERS rdf:resource="#e12"/>
+</owl:NamedIndividual>
+<owl:NamedIndividual rdf:about="#a13"><rdf:type rdf:resource="#Action"/>
+<name rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Выбор способа оплаты</name>
+<type rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Click</type>
+<INVOLVES_INTERACTION_WITH rdf:resource="#i8"/>
+<PRECEDES rdf:resource="#a14"/>
+<TRIGGERS rdf:resource="#e13"/>
+</owl:NamedIndividual>
+<owl:NamedIndividual rdf:about="#a14"><rdf:type rdf:resource="#Action"/>
+<name rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Подтверждение заказа</name>
+<type rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Click</type>
+<INVOLVES_INTERACTION_WITH rdf:resource="#i9"/>
+<TRIGGERS rdf:resource="#e14"/>
+</owl:NamedIndividual>
+<owl:NamedIndividual rdf:about="#e1"><rdf:type rdf:resource="#Event"/>
+<name rdf:datatype="http://www.w3.org/2001/XMLSchema#string">catalogScreen_view</name>
+</owl:NamedIndividual>
+<owl:NamedIndividual rdf:about="#e2"><rdf:type rdf:resource="#Event"/>
+<name rdf:datatype="http://www.w3.org/2001/XMLSchema#string">searchField_click</name>
+</owl:NamedIndividual>
+<owl:NamedIndividual rdf:about="#e3"><rdf:type rdf:resource="#Event"/>
+<name rdf:datatype="http://www.w3.org/2001/XMLSchema#string">searchField_type</name>
+</owl:NamedIndividual>
+<owl:NamedIndividual rdf:about="#e4"><rdf:type rdf:resource="#Event"/>
+<name rdf:datatype="http://www.w3.org/2001/XMLSchema#string">searchScreen_view</name>
+</owl:NamedIndividual>
+<owl:NamedIndividual rdf:about="#e5"><rdf:type rdf:resource="#Event"/>
+<name rdf:datatype="http://www.w3.org/2001/XMLSchema#string">searchScreen_scroll</name>
+</owl:NamedIndividual>
+<owl:NamedIndividual rdf:about="#e6"><rdf:type rdf:resource="#Event"/>
+<name rdf:datatype="http://www.w3.org/2001/XMLSchema#string">addToCartButton_click</name>
+</owl:NamedIndividual>
+<owl:NamedIndividual rdf:about="#e7"><rdf:type rdf:resource="#Event"/>
+<name rdf:datatype="http://www.w3.org/2001/XMLSchema#string">cartScreen_view</name>
+</owl:NamedIndividual>
+<owl:NamedIndividual rdf:about="#e8"><rdf:type rdf:resource="#Event"/>
+<name rdf:datatype="http://www.w3.org/2001/XMLSchema#string">cartScreen_scroll</name>
+</owl:NamedIndividual>
+<owl:NamedIndividual rdf:about="#e9"><rdf:type rdf:resource="#Event"/>
+<name rdf:datatype="http://www.w3.org/2001/XMLSchema#string">checkoutButton_click</name>
+</owl:NamedIndividual>
+<owl:NamedIndividual rdf:about="#e10"><rdf:type rdf:resource="#Event"/>
+<name rdf:datatype="http://www.w3.org/2001/XMLSchema#string">deliveryScreen_view</name>
+</owl:NamedIndividual>
+<owl:NamedIndividual rdf:about="#e11"><rdf:type rdf:resource="#Event"/>
+<name rdf:datatype="http://www.w3.org/2001/XMLSchema#string">deliveryScreen_click</name>
+</owl:NamedIndividual>
+<owl:NamedIndividual rdf:about="#e12"><rdf:type rdf:resource="#Event"/>
+<name rdf:datatype="http://www.w3.org/2001/XMLSchema#string">paymentScreen_view</name>
+</owl:NamedIndividual>
+<owl:NamedIndividual rdf:about="#e13"><rdf:type rdf:resource="#Event"/>
+<name rdf:datatype="http://www.w3.org/2001/XMLSchema#string">paymentScreen_click</name>
+</owl:NamedIndividual>
+<owl:NamedIndividual rdf:about="#e14"><rdf:type rdf:resource="#Event"/>
+<name rdf:datatype="http://www.w3.org/2001/XMLSchema#string">confirmOrderButton_click</name>
+</owl:NamedIndividual>
+</rdf:RDF>

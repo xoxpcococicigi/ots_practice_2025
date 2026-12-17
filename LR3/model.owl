@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:owl="http://www.w3.org/2002/07/owl#" xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#" xmlns="https://github.com/xoxpcococicigi/ots_practice_2025/LR3#" xml:base="https://github.com/xoxpcococicigi/ots_practice_2025/LR3">
+<owl:Ontology rdf:about=""/>
+<owl:Class rdf:about="#Album"/>
+<owl:Class rdf:about="#Artist"/>
+<owl:Class rdf:about="#Playlist"/>
+<owl:Class rdf:about="#Track"/>
+<owl:Class rdf:about="#LongTrack"><rdfs:subClassOf rdf:resource="#Track"/></owl:Class>
+<owl:ObjectProperty rdf:about="#CONTAINS"/>
+<owl:ObjectProperty rdf:about="#HAS_ARTIST"/>
+<owl:ObjectProperty rdf:about="#HAS_TRACK"/>
+<owl:ObjectProperty rdf:about="#IS_AUTHOR_OF"/>
+<owl:DatatypeProperty rdf:about="#duration"/>
+<owl:DatatypeProperty rdf:about="#name"/>
+<owl:DatatypeProperty rdf:about="#title"/>
+<owl:DatatypeProperty rdf:about="#year"/>
+<owl:NamedIndividual rdf:about="#artist1"><rdf:type rdf:resource="#Artist"/>
+<name rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Queen</name>
+<IS_AUTHOR_OF rdf:resource="#album1"/>
+</owl:NamedIndividual>
+<owl:NamedIndividual rdf:about="#album1"><rdf:type rdf:resource="#Album"/>
+<title rdf:datatype="http://www.w3.org/2001/XMLSchema#string">A Night at the Opera</title>
+<year rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1975</year>
+<HAS_TRACK rdf:resource="#track1"/>
+<HAS_TRACK rdf:resource="#track2"/>
+</owl:NamedIndividual>
+<owl:NamedIndividual rdf:about="#playlist1"><rdf:type rdf:resource="#Playlist"/>
+<title rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Для учёбы</title>
+<CONTAINS rdf:resource="#track1"/>
+<CONTAINS rdf:resource="#track2"/>
+</owl:NamedIndividual>
+<owl:NamedIndividual rdf:about="#track1"><rdf:type rdf:resource="#Track"/>
+<rdf:type rdf:resource="#LongTrack"/>
+<title rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Bohemian Rhapsody</title>
+<duration rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">354</duration>
+<HAS_ARTIST rdf:resource="#artist1"/>
+</owl:NamedIndividual>
+<owl:NamedIndividual rdf:about="#track2"><rdf:type rdf:resource="#Track"/>
+<title rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Love of My Life</title>
+<duration rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">219</duration>
+<HAS_ARTIST rdf:resource="#artist1"/>
+</owl:NamedIndividual>
+<owl:NamedIndividual rdf:about="#artist2"><rdf:type rdf:resource="#Artist"/>
+<name rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Eminem</name>
+<IS_AUTHOR_OF rdf:resource="#album2"/>
+</owl:NamedIndividual>
+<owl:NamedIndividual rdf:about="#album2"><rdf:type rdf:resource="#Album"/>
+<title rdf:datatype="http://www.w3.org/2001/XMLSchema#string">The Eminem Show</title>
+<year rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2002</year>
+<HAS_TRACK rdf:resource="#track3"/>
+<HAS_TRACK rdf:resource="#track4"/>
+</owl:NamedIndividual>
+<owl:NamedIndividual rdf:about="#playlist2"><rdf:type rdf:resource="#Playlist"/>
+<title rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Тренировка</title>
+<CONTAINS rdf:resource="#track3"/>
+<CONTAINS rdf:resource="#track4"/>
+</owl:NamedIndividual>
+<owl:NamedIndividual rdf:about="#track3"><rdf:type rdf:resource="#Track"/>
+<rdf:type rdf:resource="#LongTrack"/>
+<title rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Lose Yourself</title>
+<duration rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">326</duration>
+<HAS_ARTIST rdf:resource="#artist2"/>
+</owl:NamedIndividual>
+<owl:NamedIndividual rdf:about="#track4"><rdf:type rdf:resource="#Track"/>
+<rdf:type rdf:resource="#LongTrack"/>
+<title rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Without Me</title>
+<duration rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">290</duration>
+<HAS_ARTIST rdf:resource="#artist2"/>
+</owl:NamedIndividual>
+</rdf:RDF>

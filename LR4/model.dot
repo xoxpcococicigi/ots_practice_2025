@@ -1,0 +1,9 @@
+digraph order {
+ graph [rankdir=TB, bgcolor="white", nodesep=.38, ranksep=.38]
+ node [fontname="DejaVu Sans", fontsize=13, style="rounded,filled", shape=box, color="#376486",fillcolor="#eef6fc",margin=".16,.10"]
+ edge [fontname="DejaVu Sans", fontsize=10, color="#376486", arrowsize=.75]
+ u[label="User  ·  Новый пользователь"];r[label="Reason  ·  Дома закончились продукты"]
+ s[label="Step  ·  Открыть каталог"];a[label="Action  ·  Просмотр каталога"]
+ i[label="Interface  ·  catalogScreen"]; e[label="Event  ·  catalogScreen_view",fillcolor="#dbf3e7"]
+ u->r[label="  HAS_STATE"];r->s[label="  IS_REASON_FOR"];s->a[label="  MATERIALIZES_IN"];a->i[label="  INVOLVES_INTERACTION_WITH"];a->e[label="  TRIGGERS"]
+}
